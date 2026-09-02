@@ -15,7 +15,7 @@
 
 ### :zap: Recent Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3](https://github.com/sheilalmx/miCuartoRepo/pull/3) in [sheilalmx/miCuartoRepo](https://github.com/sheilalmx/miCuartoRepo)
+1. 🚀 Published release [v0.1.0](https://github.com/sheilalmx/tercerRepo/releases/tag/v0.1.0) in [sheilalmx/tercerRepo](https://github.com/sheilalmx/tercerRepo)
 2. 💪 Opened PR [#3](https://github.com/sheilalmx/miCuartoRepo/pull/3) in [sheilalmx/miCuartoRepo](https://github.com/sheilalmx/miCuartoRepo)
 <!--END_SECTION:activity-->
 ### Hay de Nuevo
